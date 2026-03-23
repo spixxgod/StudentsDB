@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+*.exe
+*.dll
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.csproj.user
+
+# Backup files
+Backup/
+*.db
+
+# Log files
+*.log
+database_log.txt
+
+# NuGet packages
+packages/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
